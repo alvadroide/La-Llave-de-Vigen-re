@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vigenère Vault</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+
+    <div class="game-container">
+        <h1>Vigenère Vault</h1>
+        <p>¡Desencripta el código antes de que se acabe el tiempo!</p>
+
+        <div class="hud">
+            <div class="hud-item">
+                <h3>PUNTAJE</h3>
+                <span id="score">0</span>
+            </div>
+            <div class="hud-item">
+                <h3>TIEMPO</h3>
+                <span id="timer">30</span>
+            </div>
+        </div>
+
+        <div class="challenge-box">
+            <div class="prompt">Texto Cifrado:</div>
+            <div id="ciphertext">---</div>
+            
+            <div class="prompt">Pista: Longitud de la clave: <span id="key-length">?</span></div>
+        </div>
+
+        <div class="input-area">
+            <input type="text" id="key-guess" placeholder="Ingresa la clave...">
+            <button id="submit-guess">Desencriptar</button>
+        </div>
+
+        <button id="start-game" class="start-button">Iniciar Juego</button>
+        
+        <div id="feedback"></div>
+
+        <div class="highscore-box">
+            <h3>Mejores Puntajes</h3>
+            <ul id="highscore-list">
+                </ul>
+        </div>
+    </div>
+
+    <script src="{{ url_for('static', filename='js/game.js') }}"></script>
+</body>
+</html>

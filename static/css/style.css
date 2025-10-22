@@ -1,0 +1,141 @@
+@import url('https://fonts.googleapis.com/css2?family=Share+Tech+Mono&display=swap');
+
+body {
+    background-color: #0a0a0a;
+    color: #00ff41; /* Verde "Hacker" */
+    font-family: 'Share Tech Mono', monospace;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    text-shadow: 0 0 5px #00ff41;
+}
+
+.game-container {
+    width: 600px;
+    background-color: #1a1a1a;
+    border: 2px solid #00ff41;
+    padding: 20px;
+    box-shadow: 0 0 20px #00ff41;
+    text-align: center;
+}
+
+h1 {
+    color: #ffffff;
+    text-transform: uppercase;
+}
+
+.hud {
+    display: flex;
+    justify-content: space-around;
+    background: #111;
+    padding: 10px;
+    margin: 20px 0;
+    border: 1px dashed #00ff41;
+}
+
+.hud-item {
+    font-size: 1.2em;
+}
+
+#score, #timer {
+    font-size: 2em;
+    color: #ffffff;
+}
+
+.challenge-box {
+    background: #222;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 5px;
+}
+
+#ciphertext {
+    font-size: 1.8em;
+    color: #ffb800; /* Texto cifrado en ámbar */
+    letter-spacing: 3px;
+    margin: 10px 0;
+    word-wrap: break-word;
+}
+
+.prompt {
+    font-size: 1em;
+    color: #00ff41;
+}
+
+#key-guess {
+    background-color: #111;
+    border: 1px solid #00ff41;
+    color: #ffffff;
+    font-family: 'Share Tech Mono', monospace;
+    font-size: 1.2em;
+    padding: 10px;
+    width: 60%;
+    text-transform: uppercase; /* Claves siempre en mayúsculas */
+}
+
+button {
+    background-color: #00ff41;
+    color: #0a0a0a;
+    border: none;
+    padding: 12px 15px;
+    font-family: 'Share Tech Mono', monospace;
+    font-size: 1.2em;
+    cursor: pointer;
+    text-shadow: none;
+    font-weight: bold;
+}
+
+button:hover {
+    background-color: #ffffff;
+    box-shadow: 0 0 10px #ffffff;
+}
+
+.start-button {
+    width: 100%;
+    padding: 15px;
+    font-size: 1.5em;
+    margin: 10px 0;
+}
+
+#feedback {
+    margin-top: 15px;
+    font-size: 1.2em;
+    height: 20px;
+}
+
+/* Clases de feedback (correcto/incorrecto) */
+.correct {
+    color: #00ff41;
+    text-shadow: 0 0 10px #00ff41;
+}
+
+.incorrect {
+    color: #ff0000;
+    text-shadow: 0 0 10px #ff0000;
+    animation: shake 0.3s;
+}
+
+/* Animación de error */
+@keyframes shake {
+    0%, 100% { transform: translateX(0); }
+    25% { transform: translateX(-5px); }
+    75% { transform: translateX(5px); }
+}
+
+.highscore-box {
+    margin-top: 20px;
+    text-align: left;
+    border-top: 1px dashed #00ff41;
+    padding-top: 10px;
+}
+
+#highscore-list {
+    list-style: none;
+    padding: 0;
+}
+
+#highscore-list li {
+    font-size: 1.1em;
+    padding: 2px 0;
+}
